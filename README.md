@@ -52,3 +52,9 @@ The executable is written to `dist\AutoClicker-AutoTyper.exe`.
 - With **Hold only while Shift is physically held** enabled, holding Shift changes the combo seen by the hotkey listener. Release Shift to use your normal start/stop hotkey, or rebind the hotkey without Shift.
 - Holding a key relies on Windows key repeat for the continuous characters; the app presses and releases the key for exactly the duration you set.
 - The app uses `pynput` for input simulation, so it works with normal Windows applications. It will not send input to elevated apps if this app itself is not elevated.
+
+## License
+
+Copyright (c) 2026 Atlante-Systems. All rights reserved.
+
+Copying, modification, or redistribution is not permitted without prior written permission. See [LICENSE](LICENSE).
